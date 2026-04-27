@@ -1,0 +1,23 @@
+<section>
+    <h2>1. La Analogía de la Orquesta</h2>
+    <p>
+    la <strong>Unidad de Control</strong> sería como el director de la orquesta. el marca el ritmo y le dice a los músicos (la <strong>ALU</strong>) qué parte de la partitura (los datos) tienen que tocar en cada momento. Si el director erra la sincronizacion , aunque los músicos sean los mejores del mundo no se entenderia nada. unos tocarían una cosa y otros otra.no habría armonía. En una <strong>CPU</strong>, si la <strong>Unidad de Control</strong> no sincroniza bien las órdenes mediante el <strong>Reloj</strong>, el sistema se colgaría o tiraria errores porque los datos no llegan a tiempo.
+    </p>
+
+    <h2>2. Jerarquía de Ejecución</h2>
+    <p>
+        Es mucho mejor usar los <strong>Registros</strong> porque están adentro del procesador, es como tener herramientas en la mano en vez de tener que ir a buscarlas al depósito (que sería la memoria RAM). Si el procesador tiene que ir a la RAM dato x dato, el código se vuelve ultra lento porque los <strong>buses</strong> tardan mucho más en traer la info. Usar <strong>Registros</strong> hace que el programa vuele porque el acceso es casi instantáneo.
+    </p>
+
+    <h2>3. Lógica de Decisión</h2>
+    <p>
+        Cuando el hardware ve un "if", lo que pasa adentro es que la <strong>ALU</strong> (Unidad Aritmético Lógica) hace una resta o una comparación lógica entre los datos. ejemplo, resta "x" menos "10" y se fija en el resultado. si el resultado es positivo, negativo o cero, la <strong>ALU</strong> activa unas señales llamadas "flags" que le dicen a la <strong>Unidad de Control</strong> por donde debe seguir el programa.
+    </p>
+
+    <h2>4. El Ciclo de Instrucción</h2>
+    <ul>
+        <li><strong>Fetch (Captar):</strong> Es cuando el procesador busca la siguiente instrucción que tiene que hacer desde la memoria principal y la trae para "leerla".</li>
+        <li><strong>Decode (Decodificar):</strong> Aquí la <strong>Unidad de Control</strong> interpreta esa instrucción, tipo, traduce que es lo que se le está pidiendo hacer (si es una suma, un movimiento de datos, etc.).</li>
+        <li><strong>Execute (Ejecutar):</strong> Es la parte de la acción, donde la <strong>ALU</strong> hace el cálculo o la operación lógica y el resultado se guarda para seguir con lo que sigue.</li>
+    </ul>
+</section>
